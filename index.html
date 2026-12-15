@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Preencha o formulário</title>
+    <link rel="stylesheet" href="estilo/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div>
+            <a href="">contatos</a>
+        </div>
+        <nav>
+            <i id="menu" class="fa-solid fa-bars-staggered"></i>
+            <h1><a href="index.html">Mercados pral</a></h1>
+            <a id="suporte" href="suporte.html">Suporte</a>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <div>
+                <h1>Entre com seus dados</h1>
+                <form action="formulario" method="post">
+                    <label for="txtcpf">CPF: </label>
+                    <input type="number" name="txticpf" id="txtcpf" required>
+                    <br><label for="txtsenha">Senha: </label>
+                    <input type="password" name="txtisenha" id="txtsenha" required minlength="8" maxlength="15">
+                    <br><input id="entrar" type="submit" value="Entrar">
+                </form>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
