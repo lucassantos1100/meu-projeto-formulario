@@ -42,7 +42,7 @@ header i#menu {
 }
 
 header img {
-    height: 150px;
+    height: 100px;
     border-radius: 10px;
 }
 
@@ -133,8 +133,20 @@ section p {
 
 @media screen and (max-width: 768px) {
 
+    header {
+        margin-bottom: 10px;
+    }
+
     header img {
-        height: 120px;
+        height: 80px;
+    }
+
+    header i#menu {
+        font-size: 1.5em;
+    }
+
+    header a {
+        font-size: 1.3em;
     }
 
     main {
@@ -142,16 +154,24 @@ section p {
     }
     
     section {
-        width: 70%;
+        width: 80%;
+    }
+
+    section input#txtcpf {
+        width: 221px;
     }
 
     section input {
         width: 200px;
     }
     
+    section div {
+        margin-bottom: 50px;
+    }
+
     div h1 {
         text-align: center;
         font-size: 2em;
     }
-
+    
 }
