@@ -102,11 +102,11 @@ section div {
 }
 
 section input#txtcpf {
-    width: 250px;
+    width: 210px;
 }
 
 section input#txtsenha {
-    width: 221px;
+    width: 180px;
 }
 
 section input#entrar {
@@ -115,7 +115,7 @@ section input#entrar {
     color: white;
     background-color: #0089FF;
     border-radius: 10px;
-    width: 337px;
+    width: 292px;
     height: 50px;
 }
 
