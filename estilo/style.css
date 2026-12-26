@@ -136,7 +136,7 @@ section input#entrar {
     section {
         margin-top: 40px;
         width: 85%;
-        height: 430px;
+        height: auto;
     }
 
     section label, section input {
