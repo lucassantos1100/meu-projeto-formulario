@@ -3,14 +3,12 @@
 * {
     margin: 0px;
     padding: 0px;
-    box-sizing: border-box;
     font-family: Arial, Helvetica, sans-serif;
+    
 }
 
 body {
     background-image: linear-gradient(to right, #007EFF, #00D0FF);
-    height: 100vh;
-    width: 100vw;
 }
 
 header {
@@ -29,7 +27,7 @@ div a {
 }
 
 header nav {
-    background-image: linear-gradient(to right, #00D0FF, #007EFF);
+    background-color: #007EFF;
     display: flex;
     justify-content: space-around;
     align-items: center;
@@ -39,24 +37,17 @@ header nav {
 
 header i#menu {
     color: white;
-    font-size: 1.8em;
+    font-size: 2.2em;
     cursor: pointer;
 }
 
-header i {
-    cursor: pointer;
-}
-
-header i#whatsapp {
-    color: green;
-}
-
-header i#instagram {
-    color: purple;
+header img {
+    width: 170px;
+    border-radius: 10px;
 }
 
 header a {
-    font-size: 1.3em;
+    font-size: 1.7em;
     text-decoration: none;
     color: white;
 }
@@ -75,6 +66,7 @@ main {
     display: flex;
     justify-content: center;
     align-items: center;
+    
 }
 
 section {
@@ -83,8 +75,8 @@ section {
     background-color: white;
     padding: 20px;
     margin: 20px 0px;
-    width: 1000px;
-    height: 600px;
+    width: 900px;
+    height: 570px;
 
     padding: 30px;
     border-radius: 15px;
@@ -110,11 +102,11 @@ section div {
 }
 
 section input#txtcpf {
-    width: 403px;
+    width: 250px;
 }
 
 section input#txtsenha {
-    width: 375px;
+    width: 221px;
 }
 
 section input#entrar {
@@ -123,17 +115,43 @@ section input#entrar {
     color: white;
     background-color: #0089FF;
     border-radius: 10px;
-    width: 490px;
+    width: 337px;
     height: 50px;
 }
 
-section i {
+section a {
+    font-size: 3em;
+    margin: auto;
+    color: purple;
+    text-shadow: 0px 1px 1px black;
     cursor: pointer;
-    color: rgb(211, 1, 211);
-    font-size: 50px;
-    margin-top: 100px;
+    margin-bottom: 10px;
 }
 
 section i:hover {
-    color: rgb(255, 0, 255);
+    color: rgb(211, 0, 211);
+}
+
+section p {
+    text-align: center;
+    color: purple;
+    font-size: 1.3em;
+}
+
+@media screen and (max-width: 768px) {
+
+    main {
+        margin: auto;
+    }
+    
+    section {
+        width: 70%;
+    }
+    
+    div h1 {
+        text-align: center;
+        font-size: 2em;
+        
+    }
+
 }

@@ -14,8 +14,8 @@
         </div>
         <nav>
             <i id="menu" class="fa-solid fa-bars-staggered"></i>
-            <h1><a href="index.html">Mercados pral</a></h1>
-            <a id="suporte" href="suporte.html">Suporte</a>
+            <a href="index.html"><img src="imagens/Mercado Santos_ Sempre Perto.png" alt="mercado"></a>
+            <a href="suporte.html">Suporte</a>
         </nav>
     </header>
     <main>
@@ -24,13 +24,14 @@
                 <h1>Entre com seus dados</h1>
                 <form action="formulario" method="post">
                     <label for="txtcpf">CPF: </label>
-                    <input type="number" name="txticpf" id="txtcpf" required>
-                    <br><label for="txtsenha">Senha: </label>
+                    <input type="text" name="txticpf" id="txtcpf" inputmode="numeric" pattern="[0-9]*" maxlength="11" required>
+                    <br><label for="txtsenha" id="senha">Senha: </label>
                     <input type="password" name="txtisenha" id="txtsenha" required minlength="8" maxlength="15">
                     <br><input id="entrar" type="submit" value="Entrar">
                 </form>
-                <a href="#"><i class="fa-brands fa-instagram"></i></a>
             </div>
+            <a href="https://www.instagram.com/"><i class="fa-brands fa-instagram"></i></a>
+            <p>Clique aqui para ver nosso Instagram</p>
         </section>
     </main>
 </body>
